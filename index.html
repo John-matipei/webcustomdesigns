@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Webcustom_designs</title>
+
+<!-- Icons -->
+<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color:#fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background: rgba(0,0,0,0.6);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:26px;
+    color:#00eaff;
+}
+
+/* Menu */
+.menu ul{
+    display:flex;
+    list-style:none;
+}
+
+.menu ul li{
+    margin:0 15px;
+}
+
+.menu ul li a{
+    text-decoration:none;
+    color:#fff;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu ul li a:hover{
+    color:#00eaff;
+}
+
+/* Hamburger */
+.hamburger{
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* ================= HERO ================= */
+.content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 50px;
+    flex-wrap:wrap;
+}
+
+.content h3{
+    font-size:40px;
+}
+
+.content span{
+    color:#00eaff;
+}
+
+.par{
+    margin:20px 0;
+    line-height:1.6;
+}
+
+.cn{
+    background:#00eaff;
+    border:none;
+    padding:12px 30px;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.cn a{
+    text-decoration:none;
+    color:#000;
+    font-weight:bold;
+}
+
+/* ================= LOGIN CARD ================= */
+.form{
+    background:rgba(0,0,0,0.6);
+    padding:30px;
+    width:300px;
+    border-radius:10px;
+}
+
+.form h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form input{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:5px;
+}
+
+.btnn{
+    width:100%;
+    padding:10px;
+    background:#00eaff;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.icons{
+    text-align:center;
+}
+
+.icons a{
+    color:#00eaff;
+    font-size:22px;
+    margin:0 5px;
+}
+
+/* ================= WHY US ================= */
+.why-us{
+    padding:80px 50px;
+    background:#08141d;
+    text-align:center;
+}
+
+.why-us h2{
+    color:#00eaff;
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.feature{
+    background:#112b3c;
+    padding:30px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:translateY(-8px);
+}
+
+.feature ion-icon{
+    font-size:40px;
+    color:#00eaff;
+    margin-bottom:15px;
+}
+
+/* ================= STATS ================= */
+.stats{
+    padding:70px 50px;
+    background:linear-gradient(135deg,#203a43,#2c5364);
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    text-align:center;
+}
+
+.stat h3{
+    font-size:40px;
+    color:#00eaff;
+}
+
+/* ================= TEAM ================= */
+.team{
+    padding:80px 50px;
+    background:#0b1c26;
+}
+
+.team h2{
+    text-align:center;
+    color:#00eaff;
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+.team-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:30px;
+}
+
+.team-card{
+    background:#112b3c;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+}
+
+.team-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.team-card h3{
+    color:#00eaff;
+}
+
+/* ================= TESTIMONIALS ================= */
+.testimonials{
+    padding:80px 50px;
+    background:#08141d;
+    text-align:center;
+}
+
+.testimonials h2{
+    color:#00eaff;
+    margin-bottom:40px;
+}
+
+.testimonial{
+    background:#112b3c;
+    padding:25px;
+    border-radius:10px;
+    max-width:800px;
+    margin:15px auto;
+}
+
+/* ================= CTA ================= */
+.cta{
+    padding:70px 50px;
+    background:#00eaff;
+    color:#000;
+    text-align:center;
+}
+
+.cta a{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 30px;
+    background:#000;
+    color:#00eaff;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background:#000;
+    padding:25px;
+    text-align:center;
+    font-size:14px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+    .menu{
+        display:none;
+        position:absolute;
+        top:70px;
+        right:0;
+        background:#000;
+        width:100%;
+        text-align:center;
+    }
+
+    .menu ul{
+        flex-direction:column;
+    }
+
+    .menu ul li{
+        padding:15px 0;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+    .content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .form{
+        margin-top:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2 class="logo">Webcustom_designs</h2>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <ion-icon name="menu-outline"></ion-icon>
+    </div>
+
+    <div class="menu" id="menu">
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="./about.html">ABOUT</a></li>
+            <li><a href="./services.html">SERVICES</a></li>
+            <li><a href="./team.html">TEAM</a></li>
+            <li><a href="./contact.html">CONTACT</a></li>
+        </ul>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="content">
+    <div>
+        <h3>Web Design & <br><span>Development</span></h3>
+        <p class="par">
+            We build modern, scalable, and user-friendly digital solutions.
+        </p>
+        <button class="cn"><a href="https://wa.me/+254723093033" target="_blank">JOIN US</a></button>
+    </div>
+
+    <div class="form">
+        <h2>Login</h2>
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <button class="btnn" onclick="login()">LOGIN</button>
+        <div class="icons">
+            <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-whatsapp"></ion-icon></a>
+        </div>
+    </div>
+</div>
+
+<!-- WHY US -->
+<section class="why-us">
+    <h2>Why Choose Webcustom_designs?</h2>
+    <div class="features">
+        <div class="feature">
+            <ion-icon name="rocket-outline"></ion-icon>
+            <h3>Fast Delivery</h3>
+            <p>High-quality solutions delivered on time.</p>
+        </div>
+        <div class="feature">
+            <ion-icon name="shield-checkmark-outline"></ion-icon>
+            <h3>Secure Systems</h3>
+            <p>Security-first architecture and data protection.</p>
+        </div>
+        <div class="feature">
+            <ion-icon name="laptop-outline"></ion-icon>
+            <h3>Modern Tech</h3>
+            <p>Latest frameworks and best practices.</p>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div class="stat"><h3>50+</h3><p>Projects</p></div>
+    <div class="stat"><h3>30+</h3><p>Clients</p></div>
+    <div class="stat"><h3>3+</h3><p>Years</p></div>
+    <div class="stat"><h3>24/7</h3><p>Support</p></div>
+</section>
+
+<!-- TEAM -->
+<section class="team">
+    <h2>Meet Our Team</h2>
+    <div class="team-container">
+        <div class="team-card">
+            <img src="./image/brian.jpg">
+            <h3>Brian Mwendwa</h3>
+            <p>Lead Developer</p>
+        </div>
+        <div class="team-card">
+            <img src="./image/kim.jpg">
+            <h3>Edward Kimanthi</h3>
+            <p>UI/UX Designer</p>
+        </div>
+        <div class="team-card">
+            <img src="./image/john.jpg">
+            <h3>John Matipei</h3>
+            <p>Backend Engineer</p>
+        </div>
+        <div class="team-card">
+            <img src="./image/jacob.jpeg">
+            <h3>Jacob Maina</h3>
+            <p>Frontend Developer</p>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="testimonial">“Webcustom_designs delivered beyond expectations.”</div>
+    <div class="testimonial">“Professional, reliable and innovative.”</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Ready to Start Your Project?</h2>
+    <a href="https://wa.me/+254723093033" target="_blank">Contact Us</a>
+</section>
+
+<footer>
+    © 2026 Webcustom_designs
+</footer>
+
+<script>
+function toggleMenu(){
+    const menu = document.getElementById("menu");
+    menu.style.display = menu.style.display === "block" ? "none" : "block";
+}
+
+// UPDATED LOGIN: store email in localStorage and redirect
+function login() {
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    if(email === "" || password === ""){
+        alert("Please enter both email and password");
+        return;
+    }
+
+    // Save email for dashboard greeting
+    localStorage.setItem("userEmail", email);
+
+    // Redirect to dashboard page
+    window.location.href = "dashboard.html";
+}
+</script>
+
+</body>
+</html>
